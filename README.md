@@ -2,6 +2,8 @@
 
 A ten-minute film about basketball, from the first basket in 1946 to 2026, drawn in red pencil on black.
 
+[![Two players in red pencil on black. One dribbles past the other and scores.](film.gif)](https://asadi.io/basketball)
+
 It plays behind the ball at the bottom of [asadi.io](https://asadi.io/basketball).
 
 ## How it plays
